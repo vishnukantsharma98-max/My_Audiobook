@@ -1,0 +1,6 @@
+{
+  "name": "My Audiobook",
+  "description": "Personal distraction-free Text-to-Speech audiobook player with Hindi and English voices, live reading view, and background media playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
